@@ -30,15 +30,18 @@
     }
   },
   "e2b": {
-    "file": "route-e2b.gguf",
-    "sha256": "727d1e84ac29c4c03ecaa5a3426206d0d3902a27ffa43c825a64134a4dfa852c",
-    "bytes": 410688,
+    "file": "e2b.json",
+    "sha256": "3f64f9fcb82c00960810bbd412c8708b0c2e40940f3e38ad9b858ac265c35f95",
+    "bytes": 30221,
     "base": {
       "id": "gemma-4-e2b",
       "label": "Gemma 4 E2B",
       "url": "https://huggingface.co/ggml-org/gemma-4-E2B-it-GGUF/resolve/2a8538c2e2d4687953a86c422c7c623cfd022880/gemma-4-E2B-it-Q4_0.gguf",
       "bytes": 2841481184,
-      "sha256": "8e30dff3ac4c8434c49a7036fa15564bdbb6044e42bf04550bf1a096ad7e6a52"
+      "sha256": "8e30dff3ac4c8434c49a7036fa15564bdbb6044e42bf04550bf1a096ad7e6a52",
+      "pool": "mean",
+      "prefix": "",
+      "suffix": ""
     }
   }
 }
